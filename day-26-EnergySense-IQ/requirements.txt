@@ -1,0 +1,5 @@
+streamlit
+pandas
+umpy
+scikit-learn
+scipy
